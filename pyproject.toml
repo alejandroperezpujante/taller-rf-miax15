@@ -7,7 +7,7 @@ requires-python = ">=3.15"
 dependencies = [
     "matplotlib",
     "pandas",
-    "pulp>=3.3,<4",
+    "pulp>=3.3,<5",
 ]
 
 [dependency-groups]
